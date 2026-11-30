@@ -1,0 +1,54 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b0a14;
+  --panel: #12142e;
+  --border: #6f8cff;
+  --text: #e9e7f6;
+  --muted: #a7a3c2;
+  --gold: #ffd24a;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); }
+body {
+  font: 16px/1.6 ui-monospace, Menlo, Consolas, monospace;
+  /* faint scanlines */
+  background-image: repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 1px, transparent 1px 3px);
+}
+a { color: var(--gold); }
+a:hover { color: #fff; }
+img { image-rendering: pixelated; display: block; max-width: 100%; }
+
+.banner { width: 100%; aspect-ratio: 2048 / 1152; object-fit: cover; object-position: center; max-height: 46vh; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+
+header.site { display: flex; align-items: center; gap: 16px; margin: -72px 0 24px; position: relative; }
+header.site img { width: 112px; height: 112px; border-radius: 50%; border: 3px solid var(--bg); }
+header.site h1 { margin: 48px 0 0; font: 900 28px/1.1 "Arial Black", Impact, sans-serif; letter-spacing: .02em; }
+header.site p { margin: 2px 0 0; color: var(--muted); }
+
+.box {
+  background: var(--panel);
+  border: 2px solid var(--border);
+  box-shadow: 0 0 0 2px #000, 4px 4px 0 2px #000;
+  padding: 20px 22px;
+  margin: 24px 0;
+}
+.box h2 { margin: 0 0 8px; font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+
+ul.links { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+ul.links a {
+  display: block; padding: 10px 14px; text-decoration: none; color: var(--text);
+  border: 2px solid #3a3f7a; background: #0d0f24;
+}
+ul.links a:hover { border-color: var(--gold); color: #fff; }
+ul.links span { color: var(--muted); }
+
+.doc h1 { font: 900 26px/1.2 "Arial Black", Impact, sans-serif; margin: 0 0 4px; }
+.doc h2 { font-size: 17px; margin: 28px 0 6px; color: var(--gold); }
+.doc .meta { color: var(--muted); margin: 0 0 20px; }
+.doc li { margin: 4px 0; }
+
+footer { color: var(--muted); font-size: 13px; text-align: center; padding: 24px 0 40px; }
+footer a { color: var(--muted); }
+nav.top { padding: 14px 20px; }
+nav.top a { text-decoration: none; }
